@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>LoginWindow</class>
+ <widget class="QMainWindow" name="LoginWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>641</width>
+    <height>417</height>
+   </rect>
+  </property>
+
+  <property name="styleSheet">
+   <string notr="true">
+QMainWindow {
+    background-color: #0b1c2d;
+}
+QLabel {
+    color: white;
+    font-size: 14px;
+}
+QLineEdit {
+    background-color: white;
+    color: black;
+    border-radius: 5px;
+    padding: 8px;
+    font-size: 13px;
+}
+QPushButton#btnLogin {
+    background-color: #1e88e5;
+    color: white;
+    border-radius: 6px;
+    padding: 10px;
+    font-size: 14px;
+}
+QPushButton#btnLogin:hover {
+    background-color: #42a5f5;
+}
+   </string>
+  </property>
+
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="verticalLayout">
+
+    <!-- JUDUL -->
+    <item>
+     <widget class="QLabel" name="labelTitle">
+      <property name="text">
+       <string>LOGIN</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+      <property name="font">
+       <font>
+        <bold>true</bold>
+        <pointsize>16</pointsize>
+       </font>
+      </property>
+     </widget>
+    </item>
+
+    <!-- USERNAME -->
+    <item>
+     <widget class="QLineEdit" name="lineUsername">
+      <property name="placeholderText">
+       <string>Username</string>
+      </property>
+     </widget>
+    </item>
+
+    <!-- PASSWORD -->
+    <item>
+     <widget class="QLineEdit" name="linePassword">
+      <property name="echoMode">
+       <enum>QLineEdit::Password</enum>
+      </property>
+      <property name="placeholderText">
+       <string>Password</string>
+      </property>
+     </widget>
+    </item>
+
+    <!-- LOGIN BUTTON -->
+    <item>
+     <widget class="QPushButton" name="btnLogin">
+      <property name="text">
+       <string>Login</string>
+      </property>
+     </widget>
+    </item>
+
+    <!-- INFO + AKTIVASI (SEBARIS) -->
+    <item>
+     <layout class="QHBoxLayout" name="horizontalLayoutInfo">
+
+      <item>
+       <spacer name="spacerLeft">
+        <property name="orientation">
+         <enum>Qt::Horizontal</enum>
+        </property>
+        <property name="sizeHint" stdset="0">
+         <size>
+          <width>40</width>
+          <height>20</height>
+         </size>
+        </property>
+       </spacer>
+      </item>
+
+      <item>
+       <widget class="QLabel" name="labelInfo">
+        <property name="text">
+         <string>Apakah Anda pemilih dan akun belum aktif?</string>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">
+color: #cccccc;
+font-size: 12px;
+         </string>
+        </property>
+       </widget>
+      </item>
+
+      <item>
+       <widget class="QPushButton" name="btnRegister">
+        <property name="text">
+         <string>Aktivasi Akun</string>
+        </property>
+        <property name="flat">
+         <bool>true</bool>
+        </property>
+        <property name="cursor">
+         <cursorShape>PointingHandCursor</cursorShape>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">
+QPushButton {
+    background-color: transparent;
+    color: #90caf9;
+    font-size: 12px;
+    padding-left: 5px;
+}
+QPushButton:hover {
+    text-decoration: underline;
+}
+         </string>
+        </property>
+       </widget>
+      </item>
+
+      <item>
+       <spacer name="spacerRight">
+        <property name="orientation">
+         <enum>Qt::Horizontal</enum>
+        </property>
+        <property name="sizeHint" stdset="0">
+         <size>
+          <width>40</width>
+          <height>20</height>
+         </size>
+        </property>
+       </spacer>
+      </item>
+
+     </layout>
+    </item>
+
+   </layout>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

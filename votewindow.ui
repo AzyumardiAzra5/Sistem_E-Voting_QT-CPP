@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>VoteWindow</class>
+ <widget class="QMainWindow" name="VoteWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>641</width>
+    <height>441</height>
+   </rect>
+  </property>
+  <property name="styleSheet">
+   <string>
+QMainWindow { background-color: #0b1c2d; }
+QLabel { color: white; font-size: 14px; font-weight: bold; }
+QRadioButton { color: white; font-size: 13px; }
+QPushButton {
+ background-color: #1e88e5;
+ color: white;
+ padding: 8px;
+ border-radius: 6px;
+}
+QPushButton:hover { background-color: #42a5f5; }
+   </string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout">
+    <item>
+     <widget class="QLabel" name="labelTitle">
+      <property name="font">
+       <font>
+        <pointsize>-1</pointsize>
+        <bold>true</bold>
+       </font>
+      </property>
+      <property name="text">
+       <string>PILIH KANDIDAT</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignmentFlag::AlignCenter</set>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <layout class="QGridLayout" name="gridLayoutKandidat"/>
+    </item>
+    <item>
+     <widget class="QPushButton" name="btnVote">
+      <property name="text">
+       <string>Vote</string>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QPushButton" name="btnLogout">
+      <property name="text">
+       <string>Logout</string>
+      </property>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
